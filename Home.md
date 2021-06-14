@@ -13,9 +13,9 @@ You can easily navigate this wiki using the overview on the right.
 
 - [(Optional)BetterYaml Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup)
 
-- [BetterYaml Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterYaml)
-
 - [OptionalBetterYaml Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-OptionalBetterYaml)
+
+- [BetterYaml Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterYaml) (use OptionalBetterYaml when possible)
 
 ### BetterLang (language files)
 
