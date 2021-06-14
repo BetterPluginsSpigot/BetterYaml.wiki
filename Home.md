@@ -5,6 +5,25 @@ Easily add/remove config options or contents without overriding the server's set
 This tool is written specifically for Spigot plugins but may be adapted to work in any environment, feel free to fork this repo.
 We advise using a Maven project for easy dependency management.
 
+## Wiki navigation
+
+You can easily navigate this wiki using the overview on the right.
+
+### BetterYaml (config files)
+
+- [(Optional)BetterYaml Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup)
+
+- [BetterYaml Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterYaml)
+
+- [OptionalBetterYaml Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-OptionalBetterYaml)
+
+### BetterLang (language files)
+
+- [BetterLang Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterLang-setup) (included in the BetterYaml dependency!)
+
+- [BetterLang Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterLang)
+
+
 ## What can BetterYaml do?
 BetterYaml uses a template file to handle your config files, this allows you to **change comments or config contents very easily** (adding or removing options) between plugin updates.
 A very important detail in this process is that _**all server settings will remain intact**_!
