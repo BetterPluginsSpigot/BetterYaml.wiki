@@ -46,7 +46,7 @@ To prevent compatibility issues with other plugins (these may prevent your plugi
 </build>
 ```
 
-Preferably, use the latest version to get all features. Check [BetterYaml Packages](https://github.com/orgs/BetterPluginsSpigot/packages?repo_name=BetterYaml) to find which is the latest version.
+Preferably, use the latest version to get all features. Check [BetterYaml Releases](https://github.com/BetterPluginsSpigot/BetterYaml/releases) to find which is the latest version. Or check it via JitPack: [![](https://jitpack.io/v/betterpluginsspigot/betteryaml.svg)](https://jitpack.io/#betterpluginsspigot/betteryaml).
 
 For each config file, we need to create two files in our resources folder.
 Let's assume we only have one config file; but working with multiple config files is supported.
