@@ -4,7 +4,7 @@
 ***
 ### BetterYaml (config files)
 
-#### BetterYaml
+#### BetterYaml (deprecated, but supported)
 
 [Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup)
 
