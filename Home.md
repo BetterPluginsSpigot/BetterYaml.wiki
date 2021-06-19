@@ -9,6 +9,8 @@ We advise using a Maven project for easy dependency management.
 
 You can easily navigate this wiki using the overview on the right.
 
+Our javadocs can be viewed [on GitHub pages](https://betterpluginsspigot.github.io/BetterYaml/)
+
 ### BetterYaml (config files)
 
 - [(Optional)BetterYaml Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup)
