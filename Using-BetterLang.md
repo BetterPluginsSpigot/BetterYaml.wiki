@@ -14,3 +14,10 @@ Map<String, String> messages = localisation.getMessages();
 // We want to send this to a player without hard coding the message:
 player.sendMessage( messages.getOrDefault("no_permission", "no_permission") );
 ```
+
+## Logging
+BetterYaml supports printing information about the lang file (when a new file is copied or missing options are found). If you want your users to see this info, simply pass a boolean in the constructor. It is considered to be false by default.
+```
+// Simply pass a boolean as the last argument
+BetterLang localisation = new BetterLang("lang.yml", "localisedCode.yml", javaPlugin, true);
+```
