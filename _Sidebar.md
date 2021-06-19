@@ -8,17 +8,25 @@
 
 [Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup)
 
-[Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterYaml)
+[How to use](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterYaml)
 
 #### OptionalBetterYaml
 
 [Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup) (same as for BetterYaml)
 
-[Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-OptionalBetterYaml)
+[How to use](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-OptionalBetterYaml)
 
 ***
 ### BetterLang (language files)
 
 [Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterLang-setup)
 
-[Usage](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterLang)
+[How to use](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterLang)
+
+***
+### Validation
+
+Auto-correct faulty configuration values! You can create your own, custom validators.
+
+[How to use validators](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Validators)
+
