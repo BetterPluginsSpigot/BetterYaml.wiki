@@ -77,8 +77,8 @@ max_free_pizzas: {max_free_pizzas}
 # This placeholder will not be specified in the next section
 free_pizza: {free_pizza}
 
-# It is good practice to wrap placeholders that will be replaced by a String with ""
-string_option: "{string_option}"
+# For this option, we will define a default option
+string_option: {string_option}
 ```
 </details>
 
