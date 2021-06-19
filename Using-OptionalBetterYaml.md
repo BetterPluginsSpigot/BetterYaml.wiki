@@ -19,3 +19,24 @@ YamlConfiguration yaml = loadResult.get();
 // Not enough? You can also get a File instance and handle it the same way we handled the YamlConfiguration
 Optional<File> file = ourConfig.getFile();
 ```
+
+## Optional what?
+Not sure how to handle `Optional`s yet? 
+They are used to prevent NPEs and never contain a null value. In the case of BetterYaml, we can assure that we never return null so no explicit null checks are required on your end.
+
+The snippet below explains how to handle an `Optional` properly. We assume that `optionalBetterYaml` is an `OptionalBetterYaml` instance.
+```
+Optional<YamlConfiguration> config = optionalBetterYaml.get();
+// If a value is present: handle config reading
+if (config.isPresent())
+{
+  // You can safely call config.get() and go about your usual business
+  // All values are present in the YamlConfigurationSection that you just fetched and you can just read it as you would normally
+}
+else
+{
+  // Should only happen if a file is missing in your resources
+  // Handle the case where no configuration can be loaded, eg. disabling your plugin or fetch default values from somewhere and work with those (but this should never happen)
+  // We recommend disabling your plugin in this case, but that is totally up to you
+}
+```
