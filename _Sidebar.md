@@ -6,13 +6,15 @@
 
 #### BetterYaml (deprecated, but supported)
 
+Please use OptionalBetterYaml instead.
+
 [Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup)
 
-[How to use](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterYaml)
+[How to use BetterYaml](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-BetterYaml)
 
 #### OptionalBetterYaml
 
-[Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup) (same as for BetterYaml)
+[Setup](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/BetterYaml-setup)
 
 [How to use](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Using-OptionalBetterYaml)
 
