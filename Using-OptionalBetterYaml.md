@@ -20,6 +20,13 @@ YamlConfiguration yaml = loadResult.get();
 Optional<File> file = ourConfig.getFile();
 ```
 
+## Logging
+BetterYaml supports printing information about the config file (when a new file is copied or missing options are found). If you want your users to see this info, simply pass a boolean in the constructor. It is considered to be false by default.
+```
+// Simply pass a boolean as the last argument
+OptionalBetterYaml ourConfig = new OptionalBetterYaml("ourConfig.yml", javaPlugin, true);
+```
+
 ## Optional what?
 Not sure how to handle `Optional`s yet? 
 They are used to prevent NPEs and never contain a null value. In the case of BetterYaml, we can assure that we never return null so no explicit null checks are required on your end.
