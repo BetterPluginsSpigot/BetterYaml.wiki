@@ -1,6 +1,8 @@
 ## Wiki navigation
 [Wiki home](https://github.com/BetterPluginsSpigot/BetterYaml/wiki)
 
+[JavaDocs](https://betterpluginsspigot.github.io/BetterYaml/)
+
 ***
 ### BetterYaml (config files)
 
