@@ -39,7 +39,7 @@ We'd like to direct you to our JavaDocs. The [class hierarchy](https://betterplu
 One special validation class stands out: `ChainedValidator`. By design, only one validator is allowed per path. When more validators are required for a single path, `ChainedValidator` allows you to chain multiple different validators. It's constructor takes any amount of arguments, where every argument is a `Validator`. 
 
 ### Custom validations
-To create your own, custom `Validation`, simply create a class that extends [`Validation`](https://github.com/BetterPluginsSpigot/BetterYaml/blob/master/src/main/java/be/dezijwegel/betteryaml/validation/validator/Validator.java) and enable it as you would do for any of our default `Validator`s. A simple example is shown below. It ensures that a value is always a `String` and will return one in all lowercase.
+To create your own, custom `Validator`, simply create a class that extends [`Validator`](https://github.com/BetterPluginsSpigot/BetterYaml/blob/master/src/main/java/be/dezijwegel/betteryaml/validation/validator/Validator.java) and enable it as you would do for any of our default `Validator`s. A simple example is shown below. It ensures that a value is always a `String` and will return one in all lowercase.
 
 ```
 public class ToLowerCase extends Validator
