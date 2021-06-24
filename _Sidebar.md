@@ -34,3 +34,4 @@ Auto-correct faulty configuration values! You can create your own, custom valida
 
 [How to use validators](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Validators)
 
+[EXPERIMENTAL: Optional sections](https://github.com/BetterPluginsSpigot/BetterYaml/wiki/Optional-sections)
