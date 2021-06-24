@@ -7,6 +7,7 @@ As of v1.1.0, our default validation options include:
  - a set of allowed Strings 
  - automatic lowercasing
  - Chaining any number of `Validator`s (mainly useful when adding your own `Validator`s)
+ - An abstract [Validator class](https://github.com/BetterPluginsSpigot/BetterYaml/blob/master/src/main/java/be/dezijwegel/betteryaml/validation/validator/Validator.java) that you can extend to create your own validator!
 
 The best part? Faulty configuration options will automatically be fixed in the server admin's config files.
 On top of that, it is possible to create your own validators so you have full control over this process, we will get to this later.
