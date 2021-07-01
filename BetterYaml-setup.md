@@ -11,7 +11,7 @@ Add the following to your pom:
 	<dependency>
 	    <groupId>com.github.BetterPluginsSpigot</groupId>
 	    <artifactId>BetterYaml</artifactId>
-	    <version>1.0.6</version>
+	    <version>1.1.0</version>
 	</dependency>
 </dependencies>
 ```
